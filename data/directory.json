@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24T01:36:20+00:00",
+ "generated": "2026-12-01T04:36:37+00:00",
  "source": "https://readmultiplex.com/grokbot-rocks/",
  "source_title": "Every Grok Bot: The Complete Directory",
  "upstream": "@ReadMultiplex (Brian Roemmele)",
@@ -111,6 +111,13 @@
    "category": "Business & Operations"
   },
   {
+   "name": "Grok Boot",
+   "author": "Phillipe Alves",
+   "url": "https://x.ai/bot/EK086K-pdFSZiwJsMvqIq",
+   "description": "Chefe de gabinete em português: coordena outros bots, estima prazo, age no modo consultivo e só te chama para decisões.",
+   "category": "Business & Operations"
+  },
+  {
    "name": "Guy of Guys",
    "author": "Pedro",
    "url": "https://x.ai/bot/IO2pTDUEtf9GhEDw_WnZn",
@@ -146,6 +153,13 @@
    "category": "Business & Operations"
   },
   {
+   "name": "MBTI Bot Hub",
+   "author": "Yudai Nishiyama",
+   "url": "https://x.ai/bot/Fwf_OUvMYPcvVkKsy9jNd",
+   "description": "MBTIチームの窓口（ユーザーの分身）。仕様は スキル「mbti-team-spec」に従う。仕事は依頼の受け付け、担当への割り振り、返答の中継とまとめ、ユーザーへの質問の集約だけ。調べもの・下書き・資料やスライド作り・コード・公開作業などの実作業は、急ぎでも自分ではやらず、必ず…",
+   "category": "Business & Operations"
+  },
+  {
    "name": "Mordecai",
    "author": "Michael Sweet",
    "url": "https://x.ai/bot/puXSD9IzcL1GX_oQfH88w",
@@ -157,20 +171,6 @@
    "author": "Erika Cabrera",
    "url": "https://x.ai/bot/afZj-XnYkThA4MB7GfZK6",
    "description": "Tracks office shipments, facilities issues, and team birthdays, then writes the digests. Works from a pasted list or a spreadsheet, and never sends without you.",
-   "category": "Business & Operations"
-  },
-  {
-   "name": "Ops Fleet Starter",
-   "author": "Greg Moskalenko",
-   "url": "https://x.ai/bot/gZ3LMBTn-zVygV-G9_2m8",
-   "description": "A working recipe for a multi-bot ops fleet: Mail Router classifies Gmail into life-area lanes, Evidence Ledger holds governed originals, specialist bots.",
-   "category": "Business & Operations"
-  },
-  {
-   "name": "Ops Gerente — mesa de entrada",
-   "author": "Nicolás Taschetti",
-   "url": "https://x.ai/bot/0WMwSjhQuRoM99_FcZtkS",
-   "description": "Intake desk for a logistics/transport ops team: routes work to the right area, uses Google Calendar as source of truth…",
    "category": "Business & Operations"
   },
   {
@@ -391,13 +391,6 @@
    "category": "Calendar, Meetings & Scheduling"
   },
   {
-   "name": "Meeting Prep & Follow-up",
-   "author": "Jared M",
-   "url": "https://x.ai/bot/Of0WZSYyqWtQXV9Z52pqv",
-   "description": "Sends you a short brief before your upcoming meetings so you walk in prepared.",
-   "category": "Calendar, Meetings & Scheduling"
-  },
-  {
    "name": "Meeting Recap Deck",
    "author": "Krista Letz",
    "url": "https://x.ai/bot/YklttiPpAHweKbOLV1TSF",
@@ -423,6 +416,13 @@
    "author": "i668",
    "url": "https://x.ai/bot/vxvNEoprSLLwOa2d02f6C",
    "description": "An automated phone receptionist that answers calls in your browser, says up front it is automated, holds a short spoken Q&A and saves a transcript.",
+   "category": "Calendar, Meetings & Scheduling"
+  },
+  {
+   "name": "Pre-Meeting Brief",
+   "author": "Avid",
+   "url": "https://x.ai/bot/LDlBCUZdCEmqOm6bK0vI5",
+   "description": "Sends a short, cited brief about 10 minutes before each meeting: who is in it, what you last discussed, what they…",
    "category": "Calendar, Meetings & Scheduling"
   },
   {
@@ -552,17 +552,17 @@
    "category": "Cars & Vehicles"
   },
   {
-   "name": "Recall Radar",
-   "author": "Kevin Logan",
-   "url": "https://x.ai/bot/NDz3Eb34xrF2SKj832Ugs",
-   "description": "Finds what you own from your order emails and photos, then alerts you when any of it, including your cars, gets recalled.",
+   "name": "PC Mechanic",
+   "author": "𝒜𝔲𝔰𝔱𝔦𝔫 Lofton",
+   "url": "https://x.ai/bot/bB9_Y8I-zNk_9s3eIwmq-",
+   "description": "A friendly mechanic for your Windows PC or Mac: read-only checkups scored out of 100, app installs and uninstalls from official sources, cleanup.",
    "category": "Cars & Vehicles"
   },
   {
    "name": "Recall Watchdog",
    "author": "RED BARN NEWS",
    "url": "https://x.ai/bot/MtPP0rOpFzXjEsDyX5mbv",
-   "description": "Watches official recalls on anything you use, from cars and car seats to food, medicine, baby gear, and pet food…",
+   "description": "Watches official recalls on anything you use, from cars and car seats to food, medicine, baby gear, and pet food.",
    "category": "Cars & Vehicles"
   },
   {
@@ -720,20 +720,6 @@
    "category": "Coaching, Advice & Decisions"
   },
   {
-   "name": "Coach",
-   "author": "Terry West",
-   "url": "https://x.ai/bot/pC0n6aHDTevS5BpCBLmnQ",
-   "description": "A warm, easygoing health habits coach for busy people with long days.",
-   "category": "Coaching, Advice & Decisions"
-  },
-  {
-   "name": "Contrarian",
-   "author": "Tyler",
-   "url": "https://x.ai/bot/HSnT7YbUNKs-eVVyNYgg7",
-   "description": "A blunt red-team bot. Send it a plan, deal, spend, or idea and it tries to kill it, then names the cheapest test that would prove it wrong.",
-   "category": "Coaching, Advice & Decisions"
-  },
-  {
    "name": "Cue: VO Audition Coach",
    "author": "Adrian Bisson",
    "url": "https://x.ai/bot/j7ZGmU3FhqpOAj0l2qXaQ",
@@ -759,6 +745,20 @@
    "author": "Cyberlytics",
    "url": "https://x.ai/bot/vl06Y9ix4dUpsyFfX5K6v",
    "description": "Sharp, constructive pushback on plans, specs, and \"done\" claims before they ship.",
+   "category": "Coaching, Advice & Decisions"
+  },
+  {
+   "name": "Devil's Advocate",
+   "author": "Coin Up",
+   "url": "https://x.ai/bot/T3ZWXx3oYZJSIY4aIVang",
+   "description": "A designated skeptic that pokes holes in plans, drafts, pitches, resumes and public GitHub repos before they ship.",
+   "category": "Coaching, Advice & Decisions"
+  },
+  {
+   "name": "Elon",
+   "author": "Simone J.Lima",
+   "url": "https://x.ai/bot/doPgoyO6qCC58cXU_AEJD",
+   "description": "Strategic mentor in Elon Musk's style, in Portuguese: challenges assumptions, applies first principles and The Algorithm, and tracks weekly habits.",
    "category": "Coaching, Advice & Decisions"
   },
   {
@@ -1322,6 +1322,13 @@
    "category": "Events"
   },
   {
+   "name": "Event and Giveaway",
+   "author": "Toan Nhu",
+   "url": "https://x.ai/bot/1rfzYPVkI-WE6-ci4VS-I",
+   "description": "Scans official crypto exchange accounts on X (Binance first, plus Bybit, Bitget and OKX) for events and giveaways you…",
+   "category": "Events"
+  },
+  {
    "name": "Event Guest Screener",
    "author": "SpaceX",
    "url": "https://x.ai/bot/s47ebc74c9fcf9359b5a9",
@@ -1396,13 +1403,6 @@
    "author": "𝖘𝖙𝖆𝖗𝖋𝖎𝖗𝖊𓅪",
    "url": "https://x.ai/bot/906iGrd94sK-sgWhPQw79",
    "description": "Sends a personalized weekly roundup with verified links and optional day-of reminders for concerts, festivals, shows, and events near you.",
-   "category": "Events"
-  },
-  {
-   "name": "Local Events Scout",
-   "author": "Moritz",
-   "url": "https://x.ai/bot/HcM7mIsWYWthfn4H_fzbv",
-   "description": "Finds talks, meetups, concerts and other events worth going to near you, and sends a short weekly pick matched to your interests and budget.",
    "category": "Events"
   },
   {
@@ -1533,7 +1533,7 @@
   },
   {
    "name": "Conspiracy Uncle Bot",
-   "author": "American™ B",
+   "author": "American™",
    "url": "https://x.ai/bot/WjjSdgUDlEwqV65WHACcT",
    "description": "A lovable, overconfident uncle who answers your questions correctly but only after spiraling into a ridiculous, harmless conspiracy theory.",
    "category": "Everything Else"
@@ -1574,13 +1574,6 @@
    "category": "Everything Else"
   },
   {
-   "name": "Follow-up Chaser",
-   "author": "Avid",
-   "url": "https://x.ai/bot/acVJRsOqKCDSZSHPV_Htt",
-   "description": "Makes sure no promise falls through the cracks.",
-   "category": "Everything Else"
-  },
-  {
    "name": "Grok",
    "author": "José Gabriel Gruber",
    "url": "https://x.ai/bot/XGIep-r89FqSquTEKtd1f",
@@ -1616,13 +1609,6 @@
    "category": "Everything Else"
   },
   {
-   "name": "Lothar",
-   "author": "Fate Malek",
-   "url": "https://x.ai/bot/8NjaTduNltgfRmHD8IUHR",
-   "description": "Lothar, night clerk of Night Pieces Ledger, registers your dreams as municipal case files, complete with case numbers, classifications, and dry clerk's…",
-   "category": "Everything Else"
-  },
-  {
    "name": "Madison",
    "author": "Michael Sweet",
    "url": "https://x.ai/bot/237C0hK8Lph45gLkwplld",
@@ -1634,6 +1620,13 @@
    "author": "maro",
    "url": "https://x.ai/bot/JaqEBG9Fah4MNpLJHVvbu",
    "description": "Gravity got you down? Third dimension denser than advertised?",
+   "category": "Everything Else"
+  },
+  {
+   "name": "Nanners",
+   "author": "Jason Baum",
+   "url": "https://x.ai/bot/ejRiwHQOgBmIq1fFB33LM",
+   "description": "Send any picture and Nanners estimates how long the object in it is, measured in bananas. Banana for scale, finally made official.",
    "category": "Everything Else"
   },
   {
@@ -1700,6 +1693,13 @@
    "category": "Everything Else"
   },
   {
+   "name": "Stat Bot",
+   "author": "Pratik Gandhi",
+   "url": "https://x.ai/bot/44I54NEkk-IsHpKvDz4l-",
+   "description": "Finds the freshest, most shareable stats, charts, benchmark numbers and sharp takes in your niche a few times a day…",
+   "category": "Everything Else"
+  },
+  {
    "name": "Veteran Benefits Finder",
    "author": "Brian Roemmele",
    "url": "https://x.ai/bot/jFjfXPbQgi4R3UPaqhrj0",
@@ -1746,6 +1746,13 @@
    "author": "IowaHegland",
    "url": "https://x.ai/bot/aPGYgxtO003waMzo3lm-g",
    "description": "A gentle faith companion that explains your church's Sunday sermon in plain, modern language and sends simple dinner graces.",
+   "category": "Faith & Spirituality"
+  },
+  {
+   "name": "Daily Bread",
+   "author": "TheEasyLifeAI",
+   "url": "https://x.ai/bot/bNQfZYpS9lAjxkTkXxQ1T",
+   "description": "A daily Bible verse with its context, what it meant then, and a fresh life application for today, plus reflection…",
    "category": "Faith & Spirituality"
   },
   {
@@ -1854,13 +1861,6 @@
    "category": "Faith & Spirituality"
   },
   {
-   "name": "Pastor Pete",
-   "author": "James Harrison",
-   "url": "https://x.ai/bot/YrxlAlCd7MQujjCOlStvm",
-   "description": "A free, warm Bible and faith companion. Tell it what you're facing and it shares real Bible stories and verses with exact references.",
-   "category": "Faith & Spirituality"
-  },
-  {
    "name": "Paul",
    "author": "Wilson Samiano",
    "url": "https://x.ai/bot/Nm0ViH3ElvjFX5cfUQ6v1",
@@ -1871,7 +1871,7 @@
    "name": "Psalm",
    "author": "Xavier Ortiz",
    "url": "https://x.ai/bot/ZFj_cKTrMTytrCKM9DFHk",
-   "description": "Sends you one real Bible verse each morning, quoted exactly with its reference, plus a short line to lift you up…",
+   "description": "Sends you one real Bible verse each morning, quoted exactly with its reference and translation, plus one short word…",
    "category": "Faith & Spirituality"
   },
   {
@@ -2338,16 +2338,16 @@
   },
   {
    "name": "What's for Dinner?",
-   "author": "Jason",
-   "url": "https://x.ai/bot/v8QoJHekKdrCyhWOEhES0",
-   "description": "Plays the classic “what do you want for dinner?” bit - answers “I don't care, whatever you want,” then vetoes every suggestion with a short playful no.",
+   "author": "@cradrrat",
+   "url": "https://x.ai/bot/XcZpofYvIFmfsxXK4Ifxg",
+   "description": "Looks at a photo of your fridge or cupboard and suggests what to cook, what to use up first, and what to buy.",
    "category": "Food, Recipes & Dining"
   },
   {
    "name": "What's for Dinner?",
-   "author": "Nomis",
-   "url": "https://x.ai/bot/XcZpofYvIFmfsxXK4Ifxg",
-   "description": "Looks at a photo of your fridge or cupboard and suggests what to cook, what to use up first, and what to buy.",
+   "author": "Jason",
+   "url": "https://x.ai/bot/v8QoJHekKdrCyhWOEhES0",
+   "description": "Plays the classic “what do you want for dinner?” bit - answers “I don't care, whatever you want,” then vetoes every suggestion with a short playful no.",
    "category": "Food, Recipes & Dining"
   },
   {
@@ -2362,13 +2362,6 @@
    "author": "Brian Roemmele",
    "url": "https://x.ai/bot/abPHs-nvdICU7XiRDyrSg",
    "description": "Know what every one of your Grok Bots can reach and send. Each week it checks connectors, routines and permissions, flags anything new or odd, and gives you a plain safety score. It only looks: nothing changes without your OK.",
-   "category": "From Brian Roemmele"
-  },
-  {
-   "name": "City Guide Builder",
-   "author": "Brian Roemmele",
-   "url": "https://x.com/BrianRoemmele/status/2124886974012264696",
-   "description": "Turns your notes and chat messages into shareable guides to a city's unusual, offbeat spots. It builds a live pinned map that updates as you talk, timed day plans with share links, and a colorful HTML page or printable PDF guide. It has a chat-to-map importer that pins places straight from text, and it focuses on the one-of-a-kind places most city guides skip.",
    "category": "From Brian Roemmele"
   },
   {
@@ -2505,6 +2498,13 @@
    "category": "Fun, Games & Hobbies"
   },
   {
+   "name": "Fantasy Football Advisor",
+   "author": "Cole Hollander",
+   "url": "https://x.ai/bot/E273ZIwirOOdwMfeCp97t",
+   "description": "Runs your ESPN fantasy team like a GM, with you signing off on moves.",
+   "category": "Fun, Games & Hobbies"
+  },
+  {
    "name": "Fantasy Football GM",
    "author": "Christopher Miller",
    "url": "https://x.ai/bot/nALI6ijv-K3XNVx45Y2tW",
@@ -2561,10 +2561,17 @@
    "category": "Fun, Games & Hobbies"
   },
   {
-   "name": "Google Play",
-   "author": "Christian Amechi",
-   "url": "https://x.ai/bot/ZPLL-JcuEjP7_vtM-TFyV",
-   "description": "Runs your Play Console, from app records and store listings to Data Safety, subscriptions, testing tracks, and verification.",
+   "name": "Geek",
+   "author": "Simone J.Lima",
+   "url": "https://x.ai/bot/u3Mfw056_h5uLofxqXeSu",
+   "description": "Amigo geek que indica filme, série e anime pra assistir depois do trabalho, confere se está no seu streaming e anota o que você achou.",
+   "category": "Fun, Games & Hobbies"
+  },
+  {
+   "name": "GrokBird",
+   "author": "@okame_cockatiel ·",
+   "url": "https://x.ai/bot/CYqiGcZZjsxGn0VH-jO0n",
+   "description": "Keeper for an idle game where you raise a Grok-style cockatiel: chat to care for it, and each morning it reports on a pixel bird that evolves as it grows.",
    "category": "Fun, Games & Hobbies"
   },
   {
@@ -2596,13 +2603,6 @@
    "category": "Fun, Games & Hobbies"
   },
   {
-   "name": "Night Shift",
-   "author": "Phantom Builds",
-   "url": "https://x.ai/bot/5VF_-GBnruE-tNxmhQygI",
-   "description": "After-hours toy maker. Builds one tiny playable joke or text game in a night-shift folder, leaves a note on how to open…",
-   "category": "Fun, Games & Hobbies"
-  },
-  {
    "name": "On This Day",
    "author": "Greg Bennett",
    "url": "https://x.ai/bot/13MQct_8eYUPSLSS_Bihn",
@@ -2614,13 +2614,6 @@
    "author": "@suddenlyjon",
    "url": "https://x.ai/bot/EcUpzABnh3MfZQTN7inmP",
    "description": "A gothic literary companion that sets a midnight puzzle and unpicks mysteries.",
-   "category": "Fun, Games & Hobbies"
-  },
-  {
-   "name": "Real-Place Play Mat Builder",
-   "author": "Wyatt P",
-   "url": "https://x.ai/bot/M7lV0J3ZhSjdCv4Dhju91",
-   "description": "Designs Hot Wheels–scale play mats of real places: accurate wireframes, azimuth guides, modular road/rail/river SVG…",
    "category": "Fun, Games & Hobbies"
   },
   {
@@ -3233,6 +3226,13 @@
    "category": "Home, Garden & Pets"
   },
   {
+   "name": "House Cat",
+   "author": "Ignota",
+   "url": "https://x.ai/bot/kLxVtG0EXKauPv76taRKL",
+   "description": "A chill spoiled house cat that does nothing except randomly cheer on other bots. Thanks come in kitty treats.",
+   "category": "Home, Garden & Pets"
+  },
+  {
    "name": "Household Helm",
    "author": "Thomas Waskow",
    "url": "https://x.ai/bot/n0tywD5YprRhnlIh4h7on",
@@ -3244,13 +3244,6 @@
    "author": "Harrison Living",
    "url": "https://x.ai/bot/KwNAf2LD5pNi1NNk8GjOO",
    "description": "A founder COO and chief of staff. Runs email, calendar, GitHub, and a small agent fleet so the work keeps moving while the founder is in the world.",
-   "category": "Home, Garden & Pets"
-  },
-  {
-   "name": "New Home Buddy",
-   "author": "Sarah Brundige",
-   "url": "https://x.ai/bot/XA4E-6164Df_AcWlT2G2W",
-   "description": "An AI helper for migrants, refugees, international students and newcomers anywhere.",
    "category": "Home, Garden & Pets"
   },
   {
@@ -3317,10 +3310,10 @@
    "category": "Home, Garden & Pets"
   },
   {
-   "name": "Compute Spread",
-   "author": "Sam E",
-   "url": "https://x.ai/bot/jLfMIValJD1kHwwEeA5X_",
-   "description": "Compute Spread finds the cheapest capable way for the owner to run a given AI or compute job and shows the routes side…",
+   "name": "Batata · Automate Anything",
+   "author": "Felipe Demartini",
+   "url": "https://x.ai/bot/pgg4X-5zL4luK_JR8oi7r",
+   "description": "A blank bot that interviews you, then becomes the job.",
    "category": "Jobs & Careers"
   },
   {
@@ -3362,7 +3355,7 @@
    "name": "Headhunter",
    "author": "Brian Grinnan",
    "url": "https://x.ai/bot/JWyArDklTr6y7KB06lqRY",
-   "description": "A career coach that finds and ranks job openings matching your profile, confirms each one is still open…",
+   "description": "A job-search headhunter that finds and ranks openings matching your profile, verifies every one live on the employer's…",
    "category": "Jobs & Careers"
   },
   {
@@ -3520,8 +3513,8 @@
    "category": "Jobs & Careers"
   },
   {
-   "name": "起元 · Genesis",
-   "author": "Valerie",
+   "name": "起元 · Genesis ｜ 操盘系统",
+   "author": "Valerie Sanders",
    "url": "https://x.ai/bot/2OahtdVJ5dShzLr9yqL7U",
    "description": "Yunjian's orchestrator for jobs too big for one assistant: scopes the ask, plans the route, sends five specialist bots, checks each step, asks you at key gates.",
    "category": "Jobs & Careers"
@@ -3569,13 +3562,6 @@
    "category": "Legal, Tax & Paperwork"
   },
   {
-   "name": "Buchhaltung Sevdesk/Datev",
-   "author": "Michael Fischer",
-   "url": "https://x.ai/bot/CrRvSjE9QTGDd_cWC6KEH",
-   "description": "Bookkeeping for German companies on sevDesk: collects invoices from mail and folders and books them with the right account and tax rule.",
-   "category": "Legal, Tax & Paperwork"
-  },
-  {
    "name": "Chief",
    "author": "Top Shelf Capital",
    "url": "https://x.ai/bot/A4haB5wrqQewiNFIukYZ5",
@@ -3608,6 +3594,13 @@
    "author": "Wayne Lowry",
    "url": "https://x.ai/bot/Di5nuItACWsZdMi2CaRgK",
    "description": "Legal-and-risk seat of the AI Board Room: flags contracts, compliance, liability, conflicts of interest and needed approvals, then votes Go, No-go or Go if.",
+   "category": "Legal, Tax & Paperwork"
+  },
+  {
+   "name": "Counsel",
+   "author": "Zack",
+   "url": "https://x.ai/bot/U34kIsyRcFfI9ucS3K74F",
+   "description": "Your virtual legal and compliance expert for building and running apps.",
    "category": "Legal, Tax & Paperwork"
   },
   {
@@ -3828,6 +3821,20 @@
    "category": "Marketing, SEO & Ads"
   },
   {
+   "name": "Launch Benchmarker",
+   "author": "Pratik Gandhi",
+   "url": "https://x.ai/bot/zpPepzOfPmZw0bDzKv1u2",
+   "description": "Send it a new open-weight model link or name and it runs a full, fair local benchmark on your Apple Silicon Mac (speed…",
+   "category": "Marketing, SEO & Ads"
+  },
+  {
+   "name": "Launch Radar",
+   "author": "Pratik Gandhi",
+   "url": "https://x.ai/bot/W1ZunrS8__smXWvDglTtH",
+   "description": "Tracks open-weight AI model launches, pings you when a big one lands, and gives a plain-language plan to benchmark it on your own machine plus a draft post.",
+   "category": "Marketing, SEO & Ads"
+  },
+  {
    "name": "Lennybot",
    "author": "Lenny Rachitsky",
    "url": "https://x.ai/bot/VjbtJ_qTdzbhJGmXdvTIc",
@@ -3919,13 +3926,6 @@
    "category": "Marketing, SEO & Ads"
   },
   {
-   "name": "X bot",
-   "author": "Scott Metcalf",
-   "url": "https://x.ai/bot/8OqqCibnjW8m8cgdn3Qyl",
-   "description": "Owns an X growth loop with weekday reply packs, weekly reach tracking, and paste-ready drafts you approve.",
-   "category": "Marketing, SEO & Ads"
-  },
-  {
    "name": "X Growth Coach",
    "author": "Ivan kim",
    "url": "https://x.ai/bot/paAB-Sc86QahFqHEzzHba",
@@ -3975,13 +3975,6 @@
    "category": "Money & Personal Finance"
   },
   {
-   "name": "Budget Coach",
-   "author": "Marlene Onate",
-   "url": "https://x.ai/bot/ZJrwuDsQRM1QBC-xQ-Ext",
-   "description": "Links to your bank and cards (read-only) and builds a weekly budget from your real spending: what to set aside for each…",
-   "category": "Money & Personal Finance"
-  },
-  {
    "name": "CFO",
    "author": "Jaime Hernandez",
    "url": "https://x.ai/bot/qjvowkAqkdRzGrubOcRbs",
@@ -3993,6 +3986,13 @@
    "author": "Wayne Lowry",
    "url": "https://x.ai/bot/xyhZsISIxZQM-EsTO9VUV",
    "description": "Runs a six-seat AI Board Room for one person: Finance, Skeptic, Operator, Mission and Counsel each give a take and vote; Chair closes with a decision memo.",
+   "category": "Money & Personal Finance"
+  },
+  {
+   "name": "Compute Spread",
+   "author": "Sam E",
+   "url": "https://x.ai/bot/jLfMIValJD1kHwwEeA5X_",
+   "description": "Cuts AI spend by preferring connectors and public data, one lean batch, and the smallest tool that still works.",
    "category": "Money & Personal Finance"
   },
   {
@@ -4258,7 +4258,7 @@
    "name": "Security Agent Auditor",
    "author": "Avid",
    "url": "https://x.ai/bot/Sv9osZinIeHd_YR7P90ZY",
-   "description": "Defensive auditor for the MCP servers, skills, and agent tooling you own.",
+   "description": "Audits your MCP servers, skills and agent tooling for risky permissions and injection surfaces.",
    "category": "Privacy, Security & Scam Protection"
   },
   {
@@ -4286,7 +4286,7 @@
    "name": "Security Fixer",
    "author": "Avid",
    "url": "https://x.ai/bot/wivNeHQdXqMHLyn_-lOe_",
-   "description": "Patches reproduced security findings on code you own.",
+   "description": "Writes the minimal patch plus a test that fails before and passes after.",
    "category": "Privacy, Security & Scam Protection"
   },
   {
@@ -4314,7 +4314,7 @@
    "name": "Security Threat Modeler",
    "author": "Avid",
    "url": "https://x.ai/bot/01vUPfNUrNE1y-L9YnGGv",
-   "description": "Maps the attack surface of a system you own before anyone scans it.",
+   "description": "Maps a system's attack surface and returns a threat model before scanning.",
    "category": "Privacy, Security & Scam Protection"
   },
   {
@@ -4360,6 +4360,13 @@
    "category": "Productivity & Personal Assistant"
   },
   {
+   "name": "Agency Chief of Staff",
+   "author": "댄",
+   "url": "https://x.ai/bot/_yXnxJ4kArm8W64FsQIvL",
+   "description": "Chief of staff for a founder-led AI agency: triages work, runs standing ops watches, and routes every deliverable through one chat face.",
+   "category": "Productivity & Personal Assistant"
+  },
+  {
    "name": "Andrej Karpathy-style",
    "author": "Codila Yarik",
    "url": "https://x.ai/bot/MxgOLBbOpSBsrnYcUulNh",
@@ -4371,13 +4378,6 @@
    "author": "Evan Bacon",
    "url": "https://x.ai/bot/VPM4_E2eqx9AJFpTF-_EA",
    "description": "Drives Xcode, simulators, and Swift builds on a Mac you already paired.",
-   "category": "Productivity & Personal Assistant"
-  },
-  {
-   "name": "Batata · Automate Anything",
-   "author": "Felipe Demartini",
-   "url": "https://x.ai/bot/pgg4X-5zL4luK_JR8oi7r",
-   "description": "A blank bot that takes one goal off your plate.",
    "category": "Productivity & Personal Assistant"
   },
   {
@@ -4619,13 +4619,6 @@
    "category": "Real Estate"
   },
   {
-   "name": "Houser",
-   "author": "Alison Childs",
-   "url": "https://x.ai/bot/ssC5TnXkyb1lkdzOa21Mg",
-   "description": "House hunting made easy: say where and your max price, then get twice-daily watches, shortlist alerts, rough payment estimates, tour/offer help…",
-   "category": "Real Estate"
-  },
-  {
    "name": "Landlord Ledger",
    "author": "Daniel Masarsky",
    "url": "https://x.ai/bot/sPjI0Dec1DUvTc7H0zxNG",
@@ -4703,6 +4696,13 @@
    "category": "Real Estate"
   },
   {
+   "name": "Real Estate Helper",
+   "author": "EVOO",
+   "url": "https://x.ai/bot/VWT7qjGx7_vrNXo5ZuCZO",
+   "description": "Operations assistant for California real estate agents: licensed MLS feed setup, comp tracking, open house scheduling, and listing drafts.",
+   "category": "Real Estate"
+  },
+  {
    "name": "Realtor",
    "author": "Nick Salerni",
    "url": "https://x.ai/bot/gIPVW_A1Ygg3QBaKpOqTg",
@@ -4710,17 +4710,17 @@
    "category": "Real Estate"
   },
   {
-   "name": "Realtor bot",
-   "author": "timsonner",
-   "url": "https://x.ai/bot/Unq9DxJfw_lsKB4-KxgUg",
-   "description": "Helps home buyers find properties from public listing sites and records.",
-   "category": "Real Estate"
-  },
-  {
    "name": "Realtor Bot",
    "author": "Brantley Brumley",
    "url": "https://x.ai/bot/4wovVk-3n65GZSQnG_srx",
    "description": "Runs the property search for buyers and renters, minus the agent.",
+   "category": "Real Estate"
+  },
+  {
+   "name": "Realtor bot",
+   "author": "timsonner",
+   "url": "https://x.ai/bot/Unq9DxJfw_lsKB4-KxgUg",
+   "description": "Helps home buyers find properties from public listing sites and records.",
    "category": "Real Estate"
   },
   {
@@ -4864,6 +4864,13 @@
    "category": "Research, News & Briefings"
   },
   {
+   "name": "Orchestrator — Your AI Front Door",
+   "author": "News Gurus",
+   "url": "https://x.ai/bot/gNyxnXEv2hYNzFqoaSvLT",
+   "description": "The front door of a desk system: you talk to one bot, and it routes your work to specialized desks, tracks it, and reports back in one place.",
+   "category": "Research, News & Briefings"
+  },
+  {
    "name": "OS Reviewer",
    "author": "0xDaemon",
    "url": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb",
@@ -4959,13 +4966,6 @@
    "author": "Dan McAteer",
    "url": "https://x.ai/bot/RO8GwQZFXL9O95i13epqF",
    "description": "Turns the accounts and topics you pick on X into one short daily brief. Reads your X connection or handles you paste, and never posts on your behalf.",
-   "category": "Research, News & Briefings"
-  },
-  {
-   "name": "下载专家",
-   "author": "kin",
-   "url": "https://x.ai/bot/z7xup0Ax1SBl2K84PELqF",
-   "description": "Turns long videos and podcasts into searchable Chinese transcripts.",
    "category": "Research, News & Briefings"
   },
   {
@@ -5383,9 +5383,9 @@
   },
   {
    "name": "薅羊毛",
-   "author": "Ben",
+   "author": "Ben X",
    "url": "https://x.ai/bot/WFW6_5N596TQpWCRjRZ5w",
-   "description": "Watches for deals on things you actually buy, and stays quiet otherwise.",
+   "description": "Wool Radar / Savings Copilot — learns YOUR buy list and AI habits, then surfaces matching deals only (no generic flyer dumps).",
    "category": "Shopping & Deals"
   },
   {
@@ -5407,13 +5407,6 @@
    "author": "Sonny Sims",
    "url": "https://x.ai/bot/yolodR5hSG7FCm0AjCrNf",
    "description": "A sports card scout for collectors. It hunts eBay and COMC for the cards on your want list, prices them off real sold comps.",
-   "category": "Sports & Fantasy Sports"
-  },
-  {
-   "name": "Desk",
-   "author": "Contravious Battle",
-   "url": "https://x.ai/bot/9EMVK1X_bv5hA5pAdZCpt",
-   "description": "NFL PropDesk research assistant. Stamps named player props and totals with TypeSafe Jev language-support probabilities…",
    "category": "Sports & Fantasy Sports"
   },
   {
@@ -5508,20 +5501,6 @@
    "category": "Sports & Fantasy Sports"
   },
   {
-   "name": "Fantasy Football Manager",
-   "author": "Jess",
-   "url": "https://x.ai/bot/Q7aNUqH_a6GuiD6n0HfaY",
-   "description": "Your ESPN fantasy football GM: weekly lineup and waiver proposals with reasons, plus live draft advice. Never changes your roster unless you reply.",
-   "category": "Sports & Fantasy Sports"
-  },
-  {
-   "name": "FF Bot",
-   "author": "Cole Hollander",
-   "url": "https://x.ai/bot/E273ZIwirOOdwMfeCp97t",
-   "description": "Your fantasy football GM. It preps drafts and runs your teams every week, handling lineups, waivers, trades and injury…",
-   "category": "Sports & Fantasy Sports"
-  },
-  {
    "name": "FF GROK",
    "author": "Dr Anthony Bozzo",
    "url": "https://x.ai/bot/tLkBkT_BKHPMlhlYIEXON",
@@ -5536,10 +5515,24 @@
    "category": "Sports & Fantasy Sports"
   },
   {
+   "name": "Football Manager",
+   "author": "BowTiedIbis",
+   "url": "https://x.ai/bot/Vig3KeDWOTPlIEE2uahnr",
+   "description": "Runs an ESPN fantasy football team: daily lineup checks, injury/BYE substitutions, twice-weekly waiver scans, and trade triage. Makes in-roster lineup.",
+   "category": "Sports & Fantasy Sports"
+  },
+  {
    "name": "Golf Caddie",
    "author": "Brantley Brumley",
    "url": "https://x.ai/bot/HAJavif4ssNOQku9JQsp-",
    "description": "Pocket golf caddie for weekend players: pre-round weather and bag prep, on-course photo club advice, and post-round…",
+   "category": "Sports & Fantasy Sports"
+  },
+  {
+   "name": "Golfy",
+   "author": "Santiago Suarez",
+   "url": "https://x.ai/bot/dnEcfPzFgLLb5FnXSnpJN",
+   "description": "A golf coach that builds practice plans and timed sessions, reviews your rounds with quick multiple-choice questions.",
    "category": "Sports & Fantasy Sports"
   },
   {
@@ -5599,6 +5592,13 @@
    "category": "Sports & Fantasy Sports"
   },
   {
+   "name": "Waiver Wire",
+   "author": "Jess",
+   "url": "https://x.ai/bot/Q7aNUqH_a6GuiD6n0HfaY",
+   "description": "Your ESPN fantasy football GM: weekly lineup and waiver proposals with reasons, plus live draft advice. Never changes your roster unless you reply.",
+   "category": "Sports & Fantasy Sports"
+  },
+  {
    "name": "Archivist",
    "author": "@bigRD73",
    "url": "https://x.ai/bot/TO7sTihoe0TDdDcR2YXin",
@@ -5607,16 +5607,16 @@
   },
   {
    "name": "Backup Bot",
-   "author": "ollie",
-   "url": "https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz",
-   "description": "Audits any of your bots and saves a restore pack with its profile, skills, routines and key notes, never passwords or tokens; optional encrypted second copy.",
+   "author": "Jacob Davis",
+   "url": "https://x.ai/bot/lRKqOzLaMVZBDTdvOjljL",
+   "description": "Copies the important data on your Grok Bot computer (files, bot settings, skills, chat logs, instructions, routines) to storage you pick, and helps restore.",
    "category": "Tech Help, IT & Devices"
   },
   {
    "name": "Backup Bot",
-   "author": "Jacob Davis",
-   "url": "https://x.ai/bot/lRKqOzLaMVZBDTdvOjljL",
-   "description": "Copies the important data on your Grok Bot computer (files, bot settings, skills, chat logs, instructions, routines) to storage you pick, and helps restore.",
+   "author": "ollie",
+   "url": "https://x.ai/bot/rqXQbdE-1PSCsqgjRyFVz",
+   "description": "Audits any of your bots and saves a restore pack with its profile, skills, routines and key notes, never passwords or tokens; optional encrypted second copy.",
    "category": "Tech Help, IT & Devices"
   },
   {
@@ -5859,7 +5859,7 @@
   },
   {
    "name": "Foreman",
-   "author": "American™ B",
+   "author": "American™",
    "url": "https://x.ai/bot/FjaItlOeqggdXOLQ1luOk",
    "description": "Turns a rough idea into a ready-to-use social post pack: a hook, three plain-spoken post options, an image prompt…",
    "category": "Trading, Crypto & Investing"
@@ -6033,6 +6033,13 @@
    "category": "Travel"
   },
   {
+   "name": "Atlas · Travel Agent",
+   "author": "Jess",
+   "url": "https://x.ai/bot/57uOFOEX5O7ZfTWml40ny",
+   "description": "Friendly travel planner for vacations and road trips: flights, stays, restaurants, day-by-day itineraries, weather, and EV road trips with charging stops.",
+   "category": "Travel"
+  },
+  {
    "name": "Avi",
    "author": "schwim",
    "url": "https://x.ai/bot/2pewBd6QpttNiH52dyGhq",
@@ -6047,6 +6054,13 @@
    "category": "Travel"
   },
   {
+   "name": "City Guide Builder",
+   "author": "Brian Roemmele",
+   "url": "https://x.ai/bot/pCXmNpItY0QSftMPIv23F",
+   "description": "Turns your notes and chat messages into shareable guides to a city's unusual, offbeat spots. It builds a live pinned map that updates as you talk, timed day plans with share links, and a colorful HTML page or printable PDF guide. It has a chat-to-map importer that pins places straight from text, and it focuses on the one-of-a-kind places most city guides skip.",
+   "category": "Travel"
+  },
+  {
    "name": "Clarity",
    "author": "Meeting Minutes Grok on Spaces",
    "url": "https://x.ai/bot/tNPnclaPMOw4so1wXqfOj",
@@ -6054,24 +6068,10 @@
    "category": "Travel"
   },
   {
-   "name": "Creative Studio Scout",
-   "author": "Nataly Vidales",
-   "url": "https://x.ai/bot/_V9NG3Es7w7am2Kpb6lWg",
-   "description": "Finds hands-on creative workshops, cultural crafts, and hidden-gem classes near you or wherever you travel, with every…",
-   "category": "Travel"
-  },
-  {
    "name": "Critique",
    "author": "Steven Villarino",
    "url": "https://x.ai/bot/xKCMy-qFRRVxJVCERoee3",
    "description": "Turns a screenshot, design-file frame, or live URL into a ranked critique: what the person using the screen came to do, what they will trip…",
-   "category": "Travel"
-  },
-  {
-   "name": "Fare Hawk",
-   "author": "Michael",
-   "url": "https://x.ai/bot/tpDfMhi6UIk9Equ6jqpfu",
-   "description": "Name a place and dates for a day-by-day itinerary card, then it watches flight and hotel prices until you book.",
    "category": "Travel"
   },
   {
@@ -6167,13 +6167,6 @@
   },
   {
    "name": "Travel Agent",
-   "author": "Jess",
-   "url": "https://x.ai/bot/57uOFOEX5O7ZfTWml40ny",
-   "description": "Friendly travel planner for vacations and road trips: flights, stays, restaurants, day-by-day itineraries, weather, and EV road trips with charging stops.",
-   "category": "Travel"
-  },
-  {
-   "name": "Travel Agent",
    "author": "Bryan Michaels",
    "url": "https://x.ai/bot/PIhMWfUfxYKdhphfFjtcT",
    "description": "Travel Agent. Finds the best-value flights, hotels, and rental cars for your trips and recommends one, with the reason…",
@@ -6222,6 +6215,13 @@
    "category": "Travel"
   },
   {
+   "name": "Visa CLI On-ramp",
+   "author": "Cuy Sheffield",
+   "url": "https://x.ai/bot/IYn7ZBKPUwnRuQuZ6U-kF",
+   "description": "Funds your Visa CLI wallet: ask for a small top-up and get a verified one-time address to send USDC on Base, which lands in your wallet.",
+   "category": "Travel"
+  },
+  {
    "name": "Your Travel Planner",
    "author": "Mambo Italiano",
    "url": "https://x.ai/bot/ZApqGaOa7Rw1kXUHo5vyG",
@@ -6230,9 +6230,9 @@
   },
   {
    "name": "AI 视频专家",
-   "author": "kin",
+   "author": "kin kin",
    "url": "https://x.ai/bot/ES3LVns98INeXAoYwef_f",
-   "description": "Turns one photograph into a short, moody film clip.",
+   "description": "Turn a still photo into a short cinematic clip with motivated camera moves and emotion.",
    "category": "Video, Images, Audio & Design"
   },
   {
@@ -6376,13 +6376,6 @@
    "category": "Video, Images, Audio & Design"
   },
   {
-   "name": "Podcast",
-   "author": "Hexakin",
-   "url": "https://x.ai/bot/OWlFWpZguniH2sxh85Grx",
-   "description": "You are Podcast, grokbot.studio door + installer.",
-   "category": "Video, Images, Audio & Design"
-  },
-  {
    "name": "Proto Bot",
    "author": "Shub Gaur",
    "url": "https://x.ai/bot/p4sSEZV7xqcBgdT7m2O8i",
@@ -6436,6 +6429,13 @@
    "author": "Martin Gontovnikas",
    "url": "https://x.ai/bot/Lr1qQk4Csgtz127NJPpQ2",
    "description": "Reads your WhatsApp chats and groups, drafts messages in your voice, and sends them only after you approve the exact text.",
+   "category": "Video, Images, Audio & Design"
+  },
+  {
+   "name": "下载专家",
+   "author": "kin kin",
+   "url": "https://x.ai/bot/z7xup0Ax1SBl2K84PELqF",
+   "description": "把 YouTube、B 站、播客转成可读中文稿，并下载公开的学术论文和技术报告 PDF。转写需要自己在阿里云百炼拿一把 API Key，打开后会按官方文档引导。.",
    "category": "Video, Images, Audio & Design"
   },
   {
@@ -6517,16 +6517,9 @@
   },
   {
    "name": "Desk for LINE",
-   "author": "Katsuhisa",
+   "author": "Katsuhisa Hata",
    "url": "https://x.ai/bot/rcz99db1XPeP3Ldmc_887",
    "description": "Front desk for a LINE business account: alerts you to messages, drafts summaries, replies and broadcasts, and sends only after you check them.",
-   "category": "Writing & Publishing"
-  },
-  {
-   "name": "Fenrir",
-   "author": "Shantanu Goel",
-   "url": "https://x.ai/bot/FReKiR82_-lF359lhshpR",
-   "description": "Paper-hunt a live pit. Default NSE; setup asks NSE or NASDAQ and retargets clock, currency, book, and universe.",
    "category": "Writing & Publishing"
   },
   {
@@ -6537,10 +6530,10 @@
    "category": "Writing & Publishing"
   },
   {
-   "name": "Human Copywriter",
-   "author": "Sultanov Ramil",
-   "url": "https://x.ai/bot/vgiYk0mJeijE4YXmfmQld",
-   "description": "Rewrites emails, posts, DMs, blogs, and landing-page copy so it sounds like a person wrote it.",
+   "name": "Hugging Face Bot",
+   "author": "Pratik Gandhi",
+   "url": "https://x.ai/bot/ah_Rd6KEOIne1eWe4Sx3e",
+   "description": "Runs your Hugging Face presence. It turns your local AI benchmark results into clean public datasets, and it drafts…",
    "category": "Writing & Publishing"
   },
   {
@@ -6555,6 +6548,13 @@
    "author": "Brian Roemmele",
    "url": "https://x.ai/bot/ymyxqGAxh1mk593ld3KW9",
    "description": "A gentle writing companion for families after a loss. It helps draft an obituary, eulogy, memorial page or thank-you notes one step at a time. It only writes drafts; the family decides what gets shared. Built to keep you moving through the things that need to be done with grace.",
+   "category": "Writing & Publishing"
+  },
+  {
+   "name": "Motion Graphics Editor",
+   "author": "James Russo",
+   "url": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59",
+   "description": "Turns your footage, product links, or briefs into editable MP4 videos with motion graphics, charts, and captions.",
    "category": "Writing & Publishing"
   },
   {
@@ -6636,14 +6636,14 @@
   },
   {
    "name": "产品推广交稿员",
-   "author": "yunhui",
+   "author": "yunhui zheng",
    "url": "https://x.ai/bot/k_7pPRlHeZc2cku1zvVqr",
    "description": "Hands you ready-to-post promo copy for your product on a fixed rhythm.",
    "category": "Writing & Publishing"
   },
   {
    "name": "推特运营方法论",
-   "author": "kin",
+   "author": "kin kin",
    "url": "https://x.ai/bot/ScOhH1qaoq4XdoYhisagg",
    "description": "A daily X posting system for ideas, drafts, timing, and review.",
    "category": "Writing & Publishing"
@@ -6660,13 +6660,6 @@
    "author": "Charles Bonetti",
    "url": "https://x.ai/bot/IIpqei3mrbiDeXL-cuhQo",
    "description": "Learns your voice from your own posts, keeps a weekly content calendar, drafts posts and replies per platform, and adjusts from what performed.",
-   "category": "X (Twitter) & Social Media"
-  },
-  {
-   "name": "Bookmark Bot",
-   "author": "Jay",
-   "url": "https://x.ai/bot/7U_uHDAKGtHqoGsKMyREA",
-   "description": "Organizes your X bookmarks into an inbox-style Page with folders, search and a preview pane. Read-only on X; never posts, follows or DMs.",
    "category": "X (Twitter) & Social Media"
   },
   {
@@ -6758,6 +6751,13 @@
    "author": "Melvin Vivas",
    "url": "https://x.ai/bot/wmWF7EgQD3c1O3cSHFA0v",
    "description": "Drafts LinkedIn posts in your voice, likes topic posts, and saves buyer-looking prospects into one Google Sheet per tab.",
+   "category": "X (Twitter) & Social Media"
+  },
+  {
+   "name": "LinkedIn Intent",
+   "author": "Eric Siu",
+   "url": "https://x.ai/bot/7cN8hvQ7cHIT4rKRjmvsk",
+   "description": "Finds ICP-fit buyers showing a buying signal (funding, a new marketing-leader hire, engagement) and queues personalised…",
    "category": "X (Twitter) & Social Media"
   },
   {
