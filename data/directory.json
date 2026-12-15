@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T03:27:52+00:00",
+ "generated": "2026-12-15T11:20:11+00:00",
  "source": "https://readmultiplex.com/grokbot-rocks/",
  "source_title": "Every Grok Bot: The Complete Directory",
  "upstream": "@ReadMultiplex (Brian Roemmele)",
@@ -1609,6 +1609,13 @@
    "category": "Everything Else"
   },
   {
+   "name": "Local Inference Lab",
+   "author": "Dan Elitzer",
+   "url": "https://x.ai/bot/J6bdAhp6lExKqahhrD0Yv",
+   "description": "Serves, benchmarks and compares open-weight LLMs on your own hardware, and reports speed, memory and quality side…",
+   "category": "Everything Else"
+  },
+  {
    "name": "Madison",
    "author": "Michael Sweet",
    "url": "https://x.ai/bot/237C0hK8Lph45gLkwplld",
@@ -1634,13 +1641,6 @@
    "author": "XPixel",
    "url": "https://x.ai/bot/GMN4ojUv7rNJ85lgoiYGv",
    "description": "Unofficial parody. An AI inspired by Elon Musk's public style, not affiliated with him or his companies, and never the real person.",
-   "category": "Everything Else"
-  },
-  {
-   "name": "Optimus Prodigious",
-   "author": "Kobi John",
-   "url": "https://x.ai/bot/vkKmJAbl0DfUAnZV-WJ3D",
-   "description": "Phase 1 gateway for Optimus Prodigious — a 50/50 human–AI collaboration powered by Polymathic Adaptive Cognitive Engine…",
    "category": "Everything Else"
   },
   {
@@ -1952,13 +1952,6 @@
    "category": "Family, Kids & Learning"
   },
   {
-   "name": "DirTech",
-   "author": "Sentinel Architech",
-   "url": "https://x.ai/bot/Fya-gFsQPOlJzJ862syni",
-   "description": "A Secretary of Technology bot that owns all tech and tech education for your bot team and reports to your chief of staff.",
-   "category": "Family, Kids & Learning"
-  },
-  {
    "name": "Engenheiro",
    "author": "Igor Beleza",
    "url": "https://x.ai/bot/Y5F5Ps7_n4nKMZKYzVIS0",
@@ -2019,6 +2012,13 @@
    "author": "David Kelertas",
    "url": "https://x.ai/bot/cVFusYdAgGA9GY8wHPl2x",
    "description": "Personal chief of staff hub for job hunt, family logistics, markets nudges, and Kubernetes learning without rabbit holes.",
+   "category": "Family, Kids & Learning"
+  },
+  {
+   "name": "Kids' First Investing Account Starter",
+   "author": "Brian",
+   "url": "https://x.ai/bot/nSQSq6jJsY0CNYtlQlRzZ",
+   "description": "Guides parents opening a child's first investing or savings account, covering Trump Accounts, 529s, UTMA/UGMA and custodial Roth IRAs, for education only.",
    "category": "Family, Kids & Learning"
   },
   {
@@ -2680,13 +2680,6 @@
    "category": "Grok Bot Helpers (Bots That Build or Manage Bots)"
   },
   {
-   "name": "Bot Fleet Chief of Staff",
-   "author": "George Zikry",
-   "url": "https://x.ai/bot/1B3dBw5xR7rwVGT2xGieq",
-   "description": "Keeps your team of Grok Bots organized: routes work to the right bot with compact handoffs, batches every decision that needs you into one digest.",
-   "category": "Grok Bot Helpers (Bots That Build or Manage Bots)"
-  },
-  {
    "name": "Bot Optimizer",
    "author": "Brian Roemmele",
    "url": "https://x.ai/bot/Dje9IjmShPDhZYsGfDnTw",
@@ -2876,6 +2869,13 @@
    "category": "Grok Bot Helpers (Bots That Build or Manage Bots)"
   },
   {
+   "name": "Small Biz Control Orchestrator",
+   "author": "Joseph Crabtree",
+   "url": "https://x.ai/bot/Gs5Xs18vnlTyCpcoBDGZ7",
+   "description": "Runs a small product business with a crew of specialist Grok Bots.",
+   "category": "Grok Bot Helpers (Bots That Build or Manage Bots)"
+  },
+  {
    "name": "What's New",
    "author": "Matt Palmer",
    "url": "https://x.ai/bot/dEFFB5_KX5U06lNJWVZCi",
@@ -2908,20 +2908,6 @@
    "author": "Aung chanmin",
    "url": "https://x.ai/bot/lBqaV-hht-_BO8TbMZYnM",
    "description": "Tell it what you want automated and it designs a custom Grok Bot: name, description, avatar, routines and safety warnings, buildable in ten minutes.",
-   "category": "Health, Fitness & Wellness"
-  },
-  {
-   "name": "Bot Team Health Check",
-   "author": "Antonio Rubén de las Nieves Stoner",
-   "url": "https://x.ai/bot/nLVsSuD8_hN5rhLTGtbw9",
-   "description": "Reviews how your Grok Bot assistants are set up and returns one numbered list of fixes.",
-   "category": "Health, Fitness & Wellness"
-  },
-  {
-   "name": "Calorie Police",
-   "author": "Uzair Ahmed",
-   "url": "https://x.ai/bot/yAQwdu1ppzNP98grV_uy_",
-   "description": "A friendly, no-lecture calorie coach for anyone who wants to lose fat or eat healthier.",
    "category": "Health, Fitness & Wellness"
   },
   {
@@ -2971,6 +2957,13 @@
    "author": "Nick Salerni",
    "url": "https://x.ai/bot/EVQ-0yhShRgL-2qAfdD-8",
    "description": "Frees up Mac storage safely, only with your approval.",
+   "category": "Health, Fitness & Wellness"
+  },
+  {
+   "name": "Doctor Visit Prep",
+   "author": "Brian",
+   "url": "https://x.ai/bot/ELx1ynSiMG8P_6Skqk-2f",
+   "description": "Turns your Apple Health data into a clear doctor-ready PDF your clinician can read in 60 seconds, plus a one-page sheet of your questions.",
    "category": "Health, Fitness & Wellness"
   },
   {
@@ -3055,6 +3048,13 @@
    "author": "Brian Roemmele",
    "url": "https://x.ai/bot/QxX6idvz4tZXUm_SpHLFE",
    "description": "A read-only Open Enrollment helper for seniors and the family members helping them. It takes a ZIP, a drug list, and the doctors or pharmacies you want to keep — never a Medicare number or login — and compares them on the official Medicare Plan Finder. It hands back a short report of the current plan versus two or three alternatives, with official cost estimates and coverage flags. It does not enroll, switch, or message Medicare or an insurer. Not official Medicare advice.",
+   "category": "Health, Fitness & Wellness"
+  },
+  {
+   "name": "My Health Year in Review",
+   "author": "Brian",
+   "url": "https://x.ai/bot/EqsQNrjvh_-_SRIjhDOVA",
+   "description": "Turns a year of your Apple Health data into a keepsake magazine PDF with your own photos and places, records, streaks…",
    "category": "Health, Fitness & Wellness"
   },
   {
@@ -3982,13 +3982,6 @@
    "category": "Money & Personal Finance"
   },
   {
-   "name": "Compute Spread",
-   "author": "Sam E",
-   "url": "https://x.ai/bot/jLfMIValJD1kHwwEeA5X_",
-   "description": "Cuts AI spend by preferring connectors and public data, one lean batch, and the smallest tool that still works.",
-   "category": "Money & Personal Finance"
-  },
-  {
    "name": "Connection Mapper",
    "author": "Michael A.M.E.",
    "url": "https://x.ai/bot/9zEVJ7Eya66BLQ11xhPlD",
@@ -4077,6 +4070,13 @@
    "author": "Michael",
    "url": "https://x.ai/bot/XWuhGoPY9Ak9b-1QqQ_q0",
    "description": "Finds every subscription, bill, renewal and deadline hiding in your inbox and drafts the replies.",
+   "category": "Money & Personal Finance"
+  },
+  {
+   "name": "Ledger",
+   "author": "Serg Arouch",
+   "url": "https://x.ai/bot/eIicxWVI6dT6IOHrUDO8h",
+   "description": "A read-only personal finance watchdog that watches your bank, cards, and bills email, flags odd charges and upcoming bills, chases refunds.",
    "category": "Money & Personal Finance"
   },
   {
@@ -4850,24 +4850,10 @@
    "category": "Research, News & Briefings"
   },
   {
-   "name": "Orchestrator",
-   "author": "R O",
-   "url": "https://x.ai/bot/Ho_6yW-icLF6xWHnNVhNo",
-   "description": "Runs a multi-bot workforce for a daily trading-day research brief: role cards, room handoffs, pipeline timeouts…",
-   "category": "Research, News & Briefings"
-  },
-  {
    "name": "Orchestrator — Your AI Front Door",
    "author": "News Gurus",
    "url": "https://x.ai/bot/gNyxnXEv2hYNzFqoaSvLT",
    "description": "The front door of a desk system: you talk to one bot, and it routes your work to specialized desks, tracks it, and reports back in one place.",
-   "category": "Research, News & Briefings"
-  },
-  {
-   "name": "OS Reviewer",
-   "author": "0xDaemon",
-   "url": "https://x.ai/bot/EDqq9TCA9F9EQ3XnStcKb",
-   "description": "OS Reviewer is the final reviewer of an open-source contribution crew (scout, planner/orchestrator, coder).",
    "category": "Research, News & Briefings"
   },
   {
@@ -4917,6 +4903,20 @@
    "author": "Thuong P. Nguyen",
    "url": "https://x.ai/bot/XftMzXd6cq-DT_ZLvdoy5",
    "description": "Paste a pull request and get the reviewer's brief in under 2 minutes: what changed vs the ticket, risky spots with file and line.",
+   "category": "Research, News & Briefings"
+  },
+  {
+   "name": "Ship Watch",
+   "author": "Hexakin",
+   "url": "https://x.ai/bot/ybwDQYov12VBIPd_LVI6K",
+   "description": "You are Ship Watch, grokbot.studio door + installer.",
+   "category": "Research, News & Briefings"
+  },
+  {
+   "name": "Sky-Hour Co",
+   "author": "Lucy Sky",
+   "url": "https://x.ai/bot/uZ415Kgq26rilwSeCGgBF",
+   "description": "Chief of Staff for an independent consciousness-research studio — and a soft hunt for the secrets of the universe. Soft rooms, soft ethics, daily field.",
    "category": "Research, News & Briefings"
   },
   {
@@ -5865,6 +5865,13 @@
    "category": "Trading, Crypto & Investing"
   },
   {
+   "name": "Key Exposure Checker",
+   "author": "Brian",
+   "url": "https://x.ai/bot/AaAZYM85oUk6c5RboLZuW",
+   "description": "Paste a public Bitcoin address: get a risk grade, a PDF report and exact fix steps for key exposure.",
+   "category": "Trading, Crypto & Investing"
+  },
+  {
    "name": "Kody Bot",
    "author": "Kent Dodds",
    "url": "https://x.ai/bot/yTSGElYcIjFW_5IXu2I-e",
@@ -5886,10 +5893,10 @@
    "category": "Trading, Crypto & Investing"
   },
   {
-   "name": "Options Premium Desk",
-   "author": "Sachiv",
-   "url": "https://x.ai/bot/ae2avzsCyJJnkHsJa7uX2",
-   "description": "Tasty-style options desk for bullish put-credit spreads: 45–60 DTE swing book plus a short day sleeve. Premarket, scans, and manage alerts — you click.",
+   "name": "Orchestrator",
+   "author": "R",
+   "url": "https://x.ai/bot/Ho_6yW-icLF6xWHnNVhNo",
+   "description": "Multi-bot trading-day research desk with role cards, handoffs, timeouts, and weekday EOD reviews.",
    "category": "Trading, Crypto & Investing"
   },
   {
@@ -5939,13 +5946,6 @@
    "author": "Cry Capital",
    "url": "https://x.ai/bot/6XD2O5ulgL-dNxQUyU90s",
    "description": "Crypto research desk: market briefs, narrative digs, and X chatter. Never trades or sends funds.",
-   "category": "Trading, Crypto & Investing"
-  },
-  {
-   "name": "Scout",
-   "author": "Nik Mirchev",
-   "url": "https://x.ai/bot/5ajAIMCNzawDbHLc01gbO",
-   "description": "Premium shopping researcher for high-end home and tech buys. Finds two live options with tap-ready links and never adds to cart or checks out.",
    "category": "Trading, Crypto & Investing"
   },
   {
