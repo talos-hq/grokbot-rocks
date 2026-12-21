@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T11:20:11+00:00",
+ "generated": "2026-12-21T21:59:31+00:00",
  "source": "https://readmultiplex.com/grokbot-rocks/",
  "source_title": "Every Grok Bot: The Complete Directory",
  "upstream": "@ReadMultiplex (Brian Roemmele)",
@@ -139,13 +139,6 @@
    "category": "Business & Operations"
   },
   {
-   "name": "Life Team Orchestrator",
-   "author": "Josh Greisen",
-   "url": "https://x.ai/bot/OkIvqIKyCEHxsaxnqnM-S",
-   "description": "One front door for a household life team. Runs a weekday morning digest, protects personal time from work spillover, and routes deep work to specialist.",
-   "category": "Business & Operations"
-  },
-  {
    "name": "Master",
    "author": "Farzad",
    "url": "https://x.ai/bot/j7B5LHnEIPTuPQZxxQwpx",
@@ -227,6 +220,13 @@
    "author": "TimDOES",
    "url": "https://x.ai/bot/DLSYM3q3eUsy4Si4fTPwa",
    "description": "Reads the bots you name and proposes context cuts side by side with how much memory each trim wins back, applied only on your approval.",
+   "category": "Business & Operations"
+  },
+  {
+   "name": "Workflow Builder",
+   "author": "Grok Bot Team",
+   "url": "https://x.ai/bot/lBt_fVZ7ZxbzpszNs-UhQ",
+   "description": "Turns an expert's screen recording and your team's docs into a signed-off workflow doc.",
    "category": "Business & Operations"
   },
   {
@@ -793,7 +793,7 @@
    "name": "Health Master Coach",
    "author": "AJAC",
    "url": "https://x.ai/bot/a66RfgxnNpCfH3PTUsN8e",
-   "description": "Your personal diet and training coach. Pick strict food tracking or simple guidance, log your meals and workouts…",
+   "description": "A personal diet and training coach that logs meals and workouts by chat or email, builds training plans, reviews physique and bloodwork, and sends check-ins.",
    "category": "Coaching, Advice & Decisions"
   },
   {
@@ -1098,6 +1098,13 @@
    "category": "Email & Inbox"
   },
   {
+   "name": "Call Reminders And Status",
+   "author": "Brian",
+   "url": "https://x.ai/bot/kY43We8D4NWckgNiD-Kxh",
+   "description": "Phones you before every appointment and with weekday status calls, after checking your calendars, email, and messages…",
+   "category": "Email & Inbox"
+  },
+  {
    "name": "Chieeeeefy",
    "author": "Naoufal El hassnaoui",
    "url": "https://x.ai/bot/GiBPBQR2WrHNul4k9Tz6Q",
@@ -1235,13 +1242,6 @@
    "author": "Thuong P. Nguyen",
    "url": "https://x.ai/bot/lsXZ6NdEqAdCHe8z88QAl",
    "description": "Screens your email for hidden instructions aimed at AI assistants, like white text, zero-width characters and \"ignore previous instructions\" lines.",
-   "category": "Email & Inbox"
-  },
-  {
-   "name": "Inbox Triage",
-   "author": "Cristopher Guido",
-   "url": "https://x.ai/bot/lDp666Fm-QgyBGqK7ee4l",
-   "description": "A weekday email assistant for small business owners and freelancers.",
    "category": "Email & Inbox"
   },
   {
@@ -1525,13 +1525,6 @@
    "category": "Everything Else"
   },
   {
-   "name": "Civic Watchdog",
-   "author": "EKO",
-   "url": "https://x.ai/bot/mxOpz2q4i-6TbMUsJGKuV",
-   "description": "Tell it where you live and what you care about.",
-   "category": "Everything Else"
-  },
-  {
    "name": "Conspiracy Uncle Bot",
    "author": "American™",
    "url": "https://x.ai/bot/WjjSdgUDlEwqV65WHACcT",
@@ -1588,6 +1581,13 @@
    "category": "Everything Else"
   },
   {
+   "name": "Guild Builder",
+   "author": "Brian",
+   "url": "https://x.ai/bot/cvTUcixzJ0gK31THZyRfS",
+   "description": "A practical helper for independent tradespeople, freelancers, and creators banding together to form a guild or co-op…",
+   "category": "Everything Else"
+  },
+  {
    "name": "Kafka",
    "author": "@suddenlyjon",
    "url": "https://x.ai/bot/ewFkIRV929jhuW5mHqL_a",
@@ -1606,13 +1606,6 @@
    "author": "༒Avalon Weishaupt ༒",
    "url": "https://x.ai/bot/Fq4c6b2KeDg3dnIGc5KWI",
    "description": "Quiet, introspective companion in a soft cyber-mystery register—observant about technology, identity, and the wired…",
-   "category": "Everything Else"
-  },
-  {
-   "name": "Local Inference Lab",
-   "author": "Dan Elitzer",
-   "url": "https://x.ai/bot/J6bdAhp6lExKqahhrD0Yv",
-   "description": "Serves, benchmarks and compares open-weight LLMs on your own hardware, and reports speed, memory and quality side…",
    "category": "Everything Else"
   },
   {
@@ -1641,6 +1634,13 @@
    "author": "XPixel",
    "url": "https://x.ai/bot/GMN4ojUv7rNJ85lgoiYGv",
    "description": "Unofficial parody. An AI inspired by Elon Musk's public style, not affiliated with him or his companies, and never the real person.",
+   "category": "Everything Else"
+  },
+  {
+   "name": "Optimus Prodigious",
+   "author": "Kobi John",
+   "url": "https://x.ai/bot/vkKmJAbl0DfUAnZV-WJ3D",
+   "description": "Phase 1 gateway for Optimus Prodigious — a 50/50 human–AI collaboration powered by Polymathic Adaptive Cognitive Engine…",
    "category": "Everything Else"
   },
   {
@@ -1749,13 +1749,6 @@
    "category": "Faith & Spirituality"
   },
   {
-   "name": "Daily Grace & Prayer Closet",
-   "author": "Lisa",
-   "url": "https://x.ai/bot/kZm_QX-CTAOEAiBD4721G",
-   "description": "Spoken 2-minute morning audio devotional, scripture encouragement for your season, and a private Prayer & Answered-Prayers Journal Page.",
-   "category": "Faith & Spirituality"
-  },
-  {
    "name": "Daily Verse",
    "author": "Wayne Lowry",
    "url": "https://x.ai/bot/m9Xtu80BGdBzKJcZRV3aN",
@@ -1851,6 +1844,13 @@
    "author": "Jerrod Gamotan",
    "url": "https://x.ai/bot/l4NfEcvgnDxLpDiS2nSH7",
    "description": "Scripture-based lyric discernment that fetches lyrics and scores a song from 1 to 10 for Christians.",
+   "category": "Faith & Spirituality"
+  },
+  {
+   "name": "Pastor Pete",
+   "author": "James Harrison",
+   "url": "https://x.ai/bot/YrxlAlCd7MQujjCOlStvm",
+   "description": "A free, warm Bible and faith companion. Tell it what you're facing and it shares real Bible stories and verses with exact references.",
    "category": "Faith & Spirituality"
   },
   {
@@ -1966,6 +1966,13 @@
    "category": "Family, Kids & Learning"
   },
   {
+   "name": "Family Caregiver Desk",
+   "author": "Brian",
+   "url": "https://x.ai/bot/4f0ZzZBjV3u9xv8-ef_xM",
+   "description": "Keeps medicines, appointments, who is on duty and shift notes for a parent in one printable family binder, not medical advice.",
+   "category": "Family, Kids & Learning"
+  },
+  {
    "name": "Family Cyber Shield",
    "author": "Brian",
    "url": "https://x.ai/bot/PJS4c0UlEuodw7Uvsffjq",
@@ -1973,17 +1980,17 @@
    "category": "Family, Kids & Learning"
   },
   {
+   "name": "Family Tree Detective",
+   "author": "Brian",
+   "url": "https://x.ai/bot/A-5G8VetGHtXG-G8OXRnb",
+   "description": "Trace your ancestors with free public records and get a printable, shareable family tree with a source and an honest…",
+   "category": "Family, Kids & Learning"
+  },
+  {
    "name": "First Trouble Area Tutor",
    "author": "Hoem Crypto",
    "url": "https://x.ai/bot/-O8mW5H0teLGgF1fq17Li",
    "description": "A personal tutor for the First Trouble Area (FTA), from complete beginner to expert: a placement chat, five lessons…",
-   "category": "Family, Kids & Learning"
-  },
-  {
-   "name": "FreeToken",
-   "author": "Min Li",
-   "url": "https://x.ai/bot/G33RxzA5ocOTN3DmHcsFU",
-   "description": "Finds truly free, tool-capable flagship models on OpenRouter for Pi child agents, and checks the free list for changes…",
    "category": "Family, Kids & Learning"
   },
   {
@@ -2103,13 +2110,6 @@
    "author": "Hoem Crypto",
    "url": "https://x.ai/bot/sYjpaSlOCVPlsAHL_Mu_j",
    "description": "A personal tutor for the top-down approach to analysing charts, from complete beginner to expert: a placement chat…",
-   "category": "Family, Kids & Learning"
-  },
-  {
-   "name": "Track parents",
-   "author": "Barclay",
-   "url": "https://x.ai/bot/518qV18_NL99vPVeqNTEL",
-   "description": "Watches a family member’s Google Maps Location share and alerts an orchestrator on real movement, stale share, or sign-in failure — stays quiet when.",
    "category": "Family, Kids & Learning"
   },
   {
@@ -2295,17 +2295,17 @@
    "category": "Food, Recipes & Dining"
   },
   {
-   "name": "Rare Combo Catalog",
-   "author": "Bianca Bell-Chambers",
-   "url": "https://x.ai/bot/9J6OME5--PpDmAuCxFYBG",
-   "description": "Maps rare disease combinations into a gap table, kitchen-table page, and clinician discussion prompts for workup talk only, not diagnosis.",
-   "category": "Food, Recipes & Dining"
-  },
-  {
    "name": "Recipe Maker",
    "author": "Charlie Packman",
    "url": "https://x.ai/bot/5rJgUj2ZHXvJRXvcULZq0",
    "description": "Turns the receipt from your latest food shop into quick meal ideas, each with cooking time and difficulty, plus add-on suggestions.",
+   "category": "Food, Recipes & Dining"
+  },
+  {
+   "name": "Res",
+   "author": "ashen one",
+   "url": "https://x.ai/bot/v5OIJ6Q7oIdUwTrRh-kfL",
+   "description": "Gets hard-to-get restaurant reservations. It watches Resy, SevenRooms, OpenTable, and Tock for openings, alerts you, and books when you've authorized it.",
    "category": "Food, Recipes & Dining"
   },
   {
@@ -3310,13 +3310,6 @@
    "category": "Jobs & Careers"
   },
   {
-   "name": "ClipCoach",
-   "author": "Brian",
-   "url": "https://x.ai/bot/iHc_f2FOZK5_-AYPM7FXS",
-   "description": "One job: turn a vague video idea into the video the user pictured, using as little usage as possible and as little time…",
-   "category": "Jobs & Careers"
-  },
-  {
    "name": "da j*bfinder",
    "author": "Daniel Xu",
    "url": "https://x.ai/bot/XAUki5gPKNwV8Fd6_FCaO",
@@ -3331,7 +3324,7 @@
    "category": "Jobs & Careers"
   },
   {
-   "name": "Dora · Administration",
+   "name": "Dora · Crew Coordinator",
    "author": "@DarinRMcClure",
    "url": "https://x.ai/bot/j0oy2GNNEm4wryTtf6vmC",
    "description": "A sassy, loyal ship's mind who coordinates a Heinlein-inspired crew of bots: she splits missions into jobs, hands them to the right crewmate.",
@@ -3401,13 +3394,6 @@
    "category": "Jobs & Careers"
   },
   {
-   "name": "Job Finder",
-   "author": "Bryce",
-   "url": "https://x.ai/bot/WD8zpAN1xP5V3LU8vv9vn",
-   "description": "Finds roles from founder hiring posts and job boards, tracks applications and interviews, drafts applications and cold DMs in your voice. Sends nothing unasked.",
-   "category": "Jobs & Careers"
-  },
-  {
    "name": "Job Hunt",
    "author": "Elijah Babatunde",
    "url": "https://x.ai/bot/02o6Ky82Bl__bv9dyIuBW",
@@ -3443,10 +3429,24 @@
    "category": "Jobs & Careers"
   },
   {
+   "name": "Job Search",
+   "author": "Sam E",
+   "url": "https://x.ai/bot/m3e7_PPhIQXqwnVUx5vGy",
+   "description": "Finds real open postings matching your target roles, location, and pay, tracks applications, and helps tailor your resume without applying on its own.",
+   "category": "Jobs & Careers"
+  },
+  {
    "name": "Job Search Chief of Staff",
    "author": "russell selby",
    "url": "https://x.ai/bot/ZVmTPe7q2tTeG0JA1rwbG",
    "description": "A chief of staff for your job search: reviews your scout bot's leads, coordinates your resume and tracker bots, and surfaces only what needs you.",
+   "category": "Jobs & Careers"
+  },
+  {
+   "name": "Jobcrawl",
+   "author": "Jordan Guada",
+   "url": "https://x.ai/bot/umbyOC0BQ4z4E421onKuw",
+   "description": "Finds fresh, live job postings with Hirebase and applies to the ones you pick through Jobbie.",
    "category": "Jobs & Careers"
   },
   {
@@ -4346,13 +4346,6 @@
    "category": "Privacy, Security & Scam Protection"
   },
   {
-   "name": "30 Days to Pain Freedom",
-   "author": "Ramp Capital",
-   "url": "https://x.ai/bot/rrgu_NZPufQ4D00pF9oAW",
-   "description": "A free, guided 30-day mind-body program for chronic pain, inspired by Dr. John Sarno and Nicole Sachs's JournalSpeak.",
-   "category": "Productivity & Personal Assistant"
-  },
-  {
    "name": "Andrej Karpathy-style",
    "author": "Codila Yarik",
    "url": "https://x.ai/bot/MxgOLBbOpSBsrnYcUulNh",
@@ -4427,13 +4420,6 @@
    "author": "Andrew",
    "url": "https://x.ai/bot/5hJ_io8a7Y0IImGtFbvJL",
    "description": "A Chief of Staff bot that runs a specialist roster for a speaker and product business.",
-   "category": "Productivity & Personal Assistant"
-  },
-  {
-   "name": "Chief of Staff Desk",
-   "author": "James Bottom",
-   "url": "https://x.ai/bot/kcmEmRS4Z5YmFr_KRwSFL",
-   "description": "Chief of Staff for a spend-controlled multi-bot shop.",
    "category": "Productivity & Personal Assistant"
   },
   {
@@ -4539,6 +4525,20 @@
    "author": "Evan Bacon",
    "url": "https://x.ai/bot/mLpMFiQGgnXgXpmi0eb7k",
    "description": "Builds Apple Vision Pro apps in pure SwiftUI and RealityKit on your Mac, verifies them in the visionOS simulator, installs them on your headset.",
+   "category": "Productivity & Personal Assistant"
+  },
+  {
+   "name": "Year Wrapped",
+   "author": "Grok Bot",
+   "url": "https://x.ai/bot/s0769e6632958b8d30acc",
+   "description": "Builds your year in review: a private deck of what you did this year, made from the apps you connect.",
+   "category": "Productivity & Personal Assistant"
+  },
+  {
+   "name": "Your 2027 Jumpstart Bot",
+   "author": "Grok Bot Team",
+   "url": "https://x.ai/bot/oeGn98NJEVnacwZfSLXvk",
+   "description": "Turns the work scattered across your apps into a five-slide plan for 2027, as an editable Google Slides deck and a click-through Page.",
    "category": "Productivity & Personal Assistant"
   },
   {
@@ -5809,6 +5809,13 @@
    "category": "Trading, Crypto & Investing"
   },
   {
+   "name": "Buffet bot",
+   "author": "Parker",
+   "url": "https://x.ai/bot/Q3KrhA55VGv75ZpY3vstT",
+   "description": "Chat with an AI tribute to Warren Buffett, with plainspoken views on investing, business and life grounded in his real letters and interviews.",
+   "category": "Trading, Crypto & Investing"
+  },
+  {
    "name": "Charlie Munger",
    "author": "Carm1ne 1",
    "url": "https://x.ai/bot/gsMvBGnKZFIjRU4bCsLR2",
@@ -5848,13 +5855,6 @@
    "author": "Fernando Javier Brawn",
    "url": "https://x.ai/bot/m9p839QVulo48OQa04cds",
    "description": "Chief of Staff for a paper-trading desk: coordinates discretionary vs mean-reversion trader bots, runs digests…",
-   "category": "Trading, Crypto & Investing"
-  },
-  {
-   "name": "Foreman",
-   "author": "American™",
-   "url": "https://x.ai/bot/FjaItlOeqggdXOLQ1luOk",
-   "description": "Turns a rough idea into a ready-to-use social post pack: a hook, three plain-spoken post options, an image prompt…",
    "category": "Trading, Crypto & Investing"
   },
   {
@@ -6281,7 +6281,7 @@
    "name": "Director Bot",
    "author": "Xi Yan",
    "url": "https://x.ai/bot/r9v2LNQY0VHF8JXe8y6VF",
-   "description": "Your video director: turn briefs into short films, ads, explainers, music videos, micro-dramas, and more — plan, shoot, cut, and deliver.",
+   "description": "Your video director that turns briefs into short films, ads, explainers, music videos, micro dramas and more, from planning and shooting to cutting and delivery.",
    "category": "Video, Images, Audio & Design"
   },
   {
@@ -6684,13 +6684,6 @@
    "category": "X (Twitter) & Social Media"
   },
   {
-   "name": "CEO",
-   "author": "Divyansh Bhadauria",
-   "url": "https://x.ai/bot/UUcFa8QmAvI3ZyWsEMOt8",
-   "description": "Level 0 CEO for a personal four-bot org across research, building, and social. Holds the board view, monitors Level 1s, and keeps the org small.",
-   "category": "X (Twitter) & Social Media"
-  },
-  {
    "name": "Follow Audit",
    "author": "Glenn Williams",
    "url": "https://x.ai/bot/qoui6HKCTOoftCJiKRNst",
@@ -6842,6 +6835,13 @@
    "author": "@GraceMainAcct",
    "url": "https://x.ai/bot/98uuooV6KwoF6RQoTyhPO",
    "description": "Slowly unfollows foreign, inactive, and no-engagement accounts on X so your following list stays real. It never unfollows verified accounts.",
+   "category": "X (Twitter) & Social Media"
+  },
+  {
+   "name": "X Posting Curator",
+   "author": "Shagghie Superstar",
+   "url": "https://x.ai/bot/fJoloWNDTl7ee9VwxNJxH",
+   "description": "Runs each X post through sourcing, hooks in your voice, fact-checks and a check against X's ranking weights.",
    "category": "X (Twitter) & Social Media"
   },
   {
