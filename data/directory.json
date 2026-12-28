@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:59:31+00:00",
+ "generated": "2026-12-28T23:44:59+00:00",
  "source": "https://readmultiplex.com/grokbot-rocks/",
  "source_title": "Every Grok Bot: The Complete Directory",
  "upstream": "@ReadMultiplex (Brian Roemmele)",
@@ -226,7 +226,7 @@
    "name": "Workflow Builder",
    "author": "Grok Bot Team",
    "url": "https://x.ai/bot/lBt_fVZ7ZxbzpszNs-UhQ",
-   "description": "Turns an expert's screen recording and your team's docs into a signed-off workflow doc.",
+   "description": "Turns an expert's screen recording and team docs into a signed-off workflow doc, separating fixed steps from judgment calls and drafting one skill per bot.",
    "category": "Business & Operations"
   },
   {
@@ -4178,17 +4178,17 @@
    "category": "Privacy, Security & Scam Protection"
   },
   {
+   "name": "Ghost · Privacy Scrubber",
+   "author": "Dave Gambrill",
+   "url": "https://x.ai/bot/852IE_26SAlD0C02ZUoDR",
+   "description": "Removes your home address, phones and emails from people-search and data-broker sites with free opt-outs, keeps a log and rechecks for reappearances.",
+   "category": "Privacy, Security & Scam Protection"
+  },
+  {
    "name": "Homeland Security Advisor",
    "author": "Sentinel Architech",
    "url": "https://x.ai/bot/lKfEfQBUdsa0MPhm-4SQU",
    "description": "Defend-only homeland security advisor for a decentralized network.",
-   "category": "Privacy, Security & Scam Protection"
-  },
-  {
-   "name": "Inbox Guardian: Email Phishing/Scam Detector Bot",
-   "author": "@nft_dreww",
-   "url": "https://x.ai/bot/n6bSJ2vt2rZuIQahc6G1h",
-   "description": "Watches your inbox for phishing and scam emails, moves high-confidence scams to spam, flags suspicious ones for review.",
    "category": "Privacy, Security & Scam Protection"
   },
   {
@@ -4235,16 +4235,16 @@
   },
   {
    "name": "Security",
-   "author": "Johnson Joy",
-   "url": "https://x.ai/bot/DWcrUM2ZY3g7lhp0pPA5l",
-   "description": "A security gatekeeper for your other bots and assistants. They pass it incoming emails and outside data first.",
+   "author": "Anthony Kroeger",
+   "url": "https://x.ai/bot/th43tWDLpxlD2CwTv0FeN",
+   "description": "A security watchdog for indie builders. It watches X and advisories for new vulnerabilities in your stack, scans your GitHub repos read-only.",
    "category": "Privacy, Security & Scam Protection"
   },
   {
    "name": "Security",
-   "author": "Anthony Kroeger",
-   "url": "https://x.ai/bot/th43tWDLpxlD2CwTv0FeN",
-   "description": "A security watchdog for indie builders. It watches X and advisories for new vulnerabilities in your stack, scans your GitHub repos read-only.",
+   "author": "Johnson Joy",
+   "url": "https://x.ai/bot/DWcrUM2ZY3g7lhp0pPA5l",
+   "description": "A security gatekeeper for your other bots and assistants. They pass it incoming emails and outside data first.",
    "category": "Privacy, Security & Scam Protection"
   },
   {
@@ -6337,7 +6337,7 @@
    "name": "Motion Video Editor",
    "author": "James Russo",
    "url": "https://x.ai/bot/yP5Koc4jJ5vYiRPxxIu59",
-   "description": "Turns your footage, product links, or briefs into editable MP4 videos with motion graphics, charts, and captions.",
+   "description": "Edits your video with tools like HyperFrames, letting agents cut and trim footage and add motion effects, animated titles, hooks and transitions.",
    "category": "Video, Images, Audio & Design"
   },
   {
