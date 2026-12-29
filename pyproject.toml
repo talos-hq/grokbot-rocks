@@ -7,11 +7,18 @@ target-version = "py311"
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B", "SIM"]
 
+[tool.pyrighter]
+typeCheckingMode = "basic"
+pythonVersion = "3.11"
+include = ["scripts", "tests"]
+exclude = ["**/.venv", "**/__pycache__", ".cache"]
+reportMissingTypeStubs = false
+reportUnusedImport = true
+
 [tool.basedpyright]
 typeCheckingMode = "basic"
 pythonVersion = "3.11"
 include = ["scripts", "tests"]
-extraPaths = ["scripts"]
 exclude = ["**/.venv", "**/__pycache__", ".cache"]
 reportMissingTypeStubs = false
 reportUnusedImport = true

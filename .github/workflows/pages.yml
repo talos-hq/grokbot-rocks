@@ -35,6 +35,8 @@ jobs:
           verify-compile-cache: "off"
       - name: Soldr Python lint
         run: soldr lint python --check
+      - name: Pyrighter v0.4.0 check (zero baseline)
+        run: uvx --from https://github.com/forge-ci/pyrighter/releases/download/v0.4.0/pyrighter-0.4.0-py3-none-any.whl pyrighter --threads 4
       - name: Python unit tests
         run: uv run python -m unittest discover -s tests -v
 

@@ -25,6 +25,7 @@ import json
 import re
 import sys
 import urllib.request
+from collections.abc import Sequence
 from dataclasses import dataclass
 from datetime import UTC, datetime
 from enum import Enum, auto
@@ -82,11 +83,27 @@ class _HtmlTag(Enum):
     P = "p"
 
     @classmethod
-    def parse(cls, raw: str) -> _HtmlTag | None:
-        return _HTML_TAG_BY_NAME.get(raw)
+    def parse(cls, raw: str) -> _HtmlTag | None:  # pyrighter: edge
+        try:
+            return cls(raw)
+        except ValueError:
+            return None
 
 
-_HTML_TAG_BY_NAME: dict[str, _HtmlTag] = {member.value: member for member in _HtmlTag}
+class _HtmlAttr(Enum):
+    """HTML attribute names inspected by DirectoryParser."""
+
+    CLASS = "class"
+    HREF = "href"
+
+    @classmethod
+    def parse(cls, raw: str) -> _HtmlAttr | None:  # pyrighter: edge
+        try:
+            return cls(raw)
+        except ValueError:
+            return None
+
+
 _FIELD_END_TAGS = frozenset({_HtmlTag.A, _HtmlTag.B, _HtmlTag.SPAN, _HtmlTag.P})
 
 
@@ -99,13 +116,19 @@ class _TagAttrs:
     href: str | None
 
     @classmethod
-    def from_pairs(cls, attrs: list[tuple[str, str | None]]) -> _TagAttrs:
+    def parse_attrs(cls, attrs: Sequence[Sequence[str | None]]) -> _TagAttrs:
         raw_class: str | None = None
         href: str | None = None
-        for key, value in attrs:
-            if key == "class":
+        for pair in attrs:
+            if len(pair) != 2:
+                continue
+            key, value = pair[0], pair[1]
+            if key is None:
+                continue
+            attr = _HtmlAttr.parse(key)
+            if attr is _HtmlAttr.CLASS:
                 raw_class = value
-            elif key == "href":
+            elif attr is _HtmlAttr.HREF:
                 href = value
         classes = tuple((raw_class or "").split())
         return cls(raw_class=raw_class, classes=classes, href=href)
@@ -154,6 +177,14 @@ class DirectoryPayload(TypedDict):
 
 
 @dataclass(frozen=True, slots=True)
+class _BotDedupKey:
+    """Case-insensitive deduplication identity for a directory entry."""
+
+    name: str
+    author: str
+
+
+@dataclass(frozen=True, slots=True)
 class BotEntry:
     """A single scraped Grok Bot directory entry."""
 
@@ -163,8 +194,8 @@ class BotEntry:
     description: str
     category: str
 
-    def dedup_key(self) -> tuple[str, str]:
-        return (self.name.lower(), self.author.lower())
+    def dedup_key(self) -> _BotDedupKey:
+        return _BotDedupKey(name=self.name.lower(), author=self.author.lower())
 
     def to_json(self) -> BotEntryJson:
         return {
@@ -191,9 +222,9 @@ class DirectoryParser(HTMLParser):
         self._card = _CardDraft()
 
     # -- heading -------------------------------------------------------
-    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+    def handle_starttag(self, tag: str, attrs: Sequence[Sequence[str | None]]) -> None:
         parsed_tag = _HtmlTag.parse(tag)
-        tag_attrs = _TagAttrs.from_pairs(attrs)
+        tag_attrs = _TagAttrs.parse_attrs(attrs)
         if parsed_tag is _HtmlTag.H2:
             self._in_h2 = True
             self._h2_buf = []
@@ -274,7 +305,7 @@ def deduplicate_entries(raw_entries: list[BotEntry]) -> list[BotEntry]:
         if entry.category.lower() not in PSEUDO_CATEGORIES
     }
 
-    seen: set[tuple[str, str]] = set()
+    seen: set[_BotDedupKey] = set()
     entries: list[BotEntry] = []
     for entry in raw_entries:
         key = entry.dedup_key()
