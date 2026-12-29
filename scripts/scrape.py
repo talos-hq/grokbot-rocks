@@ -25,7 +25,7 @@ import json
 import re
 import sys
 import urllib.request
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -76,8 +76,8 @@ class DirectoryParser(HTMLParser):
             self._card = {}
         elif self._card_depth:
             self._card_depth += 1
-            if tag == "a" and a.get("href"):
-                self._card["url"] = a["href"]
+            if tag == "a" and (href := a.get("href")):
+                self._card["url"] = href
                 self._field, self._buf = "name", []
             elif tag == "b" and "name" not in self._card:
                 self._field, self._buf = "name", []
@@ -173,7 +173,7 @@ def main() -> int:
     entries.sort(key=lambda e: (e["category"].lower(), e["name"].lower()))
     categories = sorted({e["category"] for e in entries}, key=str.lower)
     payload = {
-        "generated": datetime.now(timezone.utc).replace(microsecond=0).isoformat(),
+        "generated": datetime.now(UTC).replace(microsecond=0).isoformat(),
         "source": SOURCE,
         "source_title": "Every Grok Bot: The Complete Directory",
         "upstream": "@ReadMultiplex (Brian Roemmele)",
