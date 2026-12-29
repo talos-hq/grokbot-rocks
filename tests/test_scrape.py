@@ -2,13 +2,9 @@
 
 from __future__ import annotations
 
-import sys
 import unittest
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
-
-from scrape import BotEntry, CardField, DirectoryParser, build_payload, deduplicate_entries
+from scripts.scrape import BotEntry, CardField, DirectoryParser, build_payload, deduplicate_entries
 
 SAMPLE_HTML = """
 <h2>From Brian Roemmele</h2>
