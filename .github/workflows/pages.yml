@@ -35,6 +35,8 @@ jobs:
           verify-compile-cache: "off"
       - name: Soldr Python lint
         run: soldr lint python --check
+      - name: Python unit tests
+        run: uv run python -m unittest discover -s tests -v
 
   build:
     needs: [lint]
